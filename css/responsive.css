@@ -1,0 +1,382 @@
+html,
+body {
+    overflow-x: hidden;
+}
+
+/* Desktop / smaller laptops */
+@media (max-width: 1200px) {
+
+    div.container,
+    div.container2,
+    div.authors-container,
+    div.community-container,
+    div.footer-container {
+        width: 88%;
+    }
+
+    div.header nav {
+        width: 88%;
+    }
+
+    div.home h2 {
+        font-size: 4rem;
+    }
+
+    div.home p {
+        font-size: 20px;
+    }
+
+    div.home-img img {
+        width: 460px;
+        height: auto;
+    }
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    div.header {
+        height: auto;
+        padding: 90px 0 50px;
+        overflow: visible;
+    }
+
+    .bg-shape {
+        display: none;
+    }
+
+    div.header nav {
+        position: static;
+        left: auto;
+        top: auto;
+        transform: none;
+        width: 100%;
+        margin-top: 0;
+        flex-wrap: wrap;
+        gap: 16px;
+        padding: 16px 20px;
+    }
+
+    div.header nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    div.container2 {
+        width: 88%;
+        flex-direction: column;
+        align-items: center;
+        gap: 36px;
+        padding-top: 70px;
+    }
+
+    div.home {
+        width: 100%;
+        height: auto;
+        align-items: center;
+        text-align: center;
+    }
+
+    div.home p {
+        max-width: 720px;
+    }
+
+    .buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    div.main-content {
+        flex-direction: column;
+        margin-top: 60px;
+    }
+
+    div.main-content .article,
+    div.side-bar {
+        width: 100%;
+    }
+
+    div.side-bar {
+        position: static;
+    }
+
+    div.trending-side,
+    div.categories {
+        margin-left: 0;
+    }
+
+    div.art-head {
+        gap: 12px;
+    }
+
+    div.author-card {
+        width: calc(50% - 12px);
+        flex: none;
+    }
+
+    div.community-body {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    div.community-left,
+    div.community-right {
+        width: 100%;
+    }
+
+    div.footer-body {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    div.footer-brand {
+        flex: 100%;
+        max-width: 100%;
+    }
+
+    div.footer-categories,
+    div.footer-newsletter {
+        flex: 1 1 280px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    div.container,
+    div.container2,
+    div.authors-container,
+    div.community-container,
+    div.footer-container {
+        width: 92%;
+    }
+
+    div.header {
+        padding: 70px 0 30px;
+    }
+
+    div.header nav {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        padding: 14px;
+    }
+
+    div.header nav h1 {
+        text-align: center;
+        font-size: 24px;
+        margin: 8px 0 0;
+    }
+
+    div.header nav ul {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    div.header nav ul i {
+        display: none;
+    }
+
+    div.subscribe {
+        display: flex;
+        justify-content: center;
+    }
+
+    div.container2 {
+        padding-top: 40px;
+    }
+
+    div.home h2,
+    .main-content .article h2,
+    div.authors-head h2,
+    div.community-head h2 {
+        font-size: 2.6rem;
+    }
+
+    div.home p,
+    div.community-desc p,
+    div.footer-brand p,
+    div.footer-newsletter p {
+        font-size: 16px;
+    }
+
+    .buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .btn-start,
+    .btn-watch,
+    .load-btn button,
+    .join-btn,
+    div.footer-newsletter button {
+        width: 100%;
+        justify-content: center;
+        padding: 16px 18px;
+        font-size: 1rem;
+    }
+
+    div.home-img img {
+        width: 100%;
+        max-width: 560px;
+        height: auto;
+    }
+
+    div.img-overlay {
+        top: 10px;
+        right: 10px;
+    }
+
+    div.main-content {
+        margin-top: 48px;
+    }
+
+    div.art-card {
+        padding: 20px;
+    }
+
+    div.art-card .content-body {
+        flex-direction: column;
+    }
+
+    div.art-card .img-card {
+        margin-right: 0;
+        margin-bottom: 15px;
+        width: 100%;
+    }
+
+    div.art-card .img-card img {
+        width: 100%;
+        height: auto;
+        max-height: 240px;
+    }
+
+    div.card-footer {
+        flex-wrap: wrap;
+        gap: 10px 14px;
+    }
+
+    div.author-card {
+        width: 100%;
+    }
+
+    div.community-left h3,
+    div.community-right h3 {
+        font-size: 1.6rem;
+    }
+
+    ul.community-features li {
+        align-items: flex-start;
+        font-size: 1rem;
+    }
+
+    div.testimonial-card p {
+        font-size: 1rem;
+    }
+
+    div.footer-bottom {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+
+    div.footer-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 576px) {
+    div.header nav {
+        padding: 12px;
+    }
+
+    div.home h2 {
+        font-size: 2rem;
+    }
+
+    div.home p {
+        padding: 10px 14px;
+    }
+
+    div.art-head {
+        margin-bottom: 28px;
+    }
+
+    div.art-card h3 {
+        font-size: 1.25rem;
+    }
+
+    div.card-footer {
+        font-size: 12px;
+    }
+
+    div.trending-side,
+    div.categories,
+    div.community-right,
+    div.community-desc,
+    div.testimonial-card {
+        padding: 18px;
+    }
+
+    div.trending-side h2,
+    div.categories h2 {
+        font-size: 1.4rem;
+    }
+
+    div.categories ul li {
+        padding: 12px;
+        font-size: 0.9rem;
+    }
+
+    div.authors-bg,
+    div.community-bg,
+    footer.footer {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    div.community-head h2,
+    div.authors-head h2 {
+        font-size: 2rem;
+    }
+
+    div.community-body {
+        gap: 24px;
+    }
+
+    .feature-icon {
+        min-width: 42px;
+        height: 42px;
+    }
+
+    div.footer-logo h2 {
+        font-size: 1.4rem;
+    }
+
+    div.footer-newsletter input,
+    div.footer-newsletter button {
+        width: 100%;
+    }
+}
+
+/* Extra small phones */
+@media (max-width: 420px) {
+    div.home h2 {
+        font-size: 1.8rem;
+    }
+
+    .load-btn button,
+    .join-btn,
+    .btn-start,
+    .btn-watch {
+        font-size: 0.95rem;
+    }
+
+    div.testimonial-author {
+        align-items: flex-start;
+    }
+}
